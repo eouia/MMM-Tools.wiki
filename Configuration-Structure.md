@@ -71,6 +71,8 @@ Samples:
 |check field | default | description
 |--- |--- |---
 |CPU_TEMP| `65` | check CPU Temp (in °C)
-|CPU_USAGE| `75` | check CPU Usage (in %)
+|CPU_USAGE| `75` | check CPU average usage (in %)
 |STORAGE_USED| `80` | check Storage use (in %)
 |MEMORY_USED| `80` | check Memory use (in %)
+
+You can disable your desire check item by setting check value to `0`
