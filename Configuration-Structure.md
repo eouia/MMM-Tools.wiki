@@ -67,7 +67,7 @@ Samples:
 |interval| `300000`| check warning interval (in ms)
 |check| {...} | values to check, if defined value is over, it display a TelegramBot warning
 
-### Field `check: {...}` in the Field `WARNING: {}`
+### Field `check: {...}` in the Field `WARNING: {...}`
 |check field | default | description
 |--- |--- |---
 |CPU_TEMP| `65` | check CPU Temp (in °C)
