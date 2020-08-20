@@ -14,7 +14,9 @@
 
 # Full Sample configuration
 
-This is the default configuration defined if you don't define any value:
+This is the default configuration defined if you don't define any value.<br>
+You can use it for a personalized configuration.<br>
+Of course, you can only add your personalized part !
 
 ```js
 {
