@@ -73,3 +73,4 @@ Of course, you can only add your personalized part !
   }
 },
 ```
+For description of any features, please read [[Configuration Structure]]
