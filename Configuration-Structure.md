@@ -76,3 +76,7 @@ Samples:
 |MEMORY_USED| `80` | check Memory use (in %)
 
 You can disable your desire check item by setting check value to `0`
+
+**CPU_USAGE** warning is actually disabled<br>
+I will try another method for doing an average of CPU usage<br>
+I don't want to take the instantaneous value to give a warning because it's not logical for a warning
